@@ -1,0 +1,36 @@
+# Core LangChain ecosystem (LCEL + Agents)
+langchain
+langchain-core
+langchain-community
+
+# Google Generative AI (Gemini via API key)
+langchain-google-genai
+google-generativeai
+
+# Tavily Search Tool
+tavily-python
+
+# Web scraping (BeautifulSoup)
+beautifulsoup4
+requests
+lxml
+
+# Environment variables
+python-dotenv
+
+# Async support (important for agents + tools)
+aiohttp
+
+# Data handling
+pydantic
+
+# Optional: Logging & utilities
+loguru
+
+# Optional: FastAPI (if you expose API later)
+fastapi
+uvicorn
+
+# Optional: Streamlit (if you build UI)
+streamlit
+rich

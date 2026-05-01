@@ -1,0 +1,43 @@
+# 🔐 Environment variables
+
+.env
+.env.*
+*.env
+
+# 🧠 Python cache
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# 🐍 Virtual environments
+
+.venv/
+venv/
+env/
+ENV/
+
+
+# 📁 Logs
+
+*.log
+
+# 🧪 Testing
+
+.pytest_cache/
+.coverage
+
+# 🗂️ IDE / Editor files
+
+.vscode/
+.idea/
+
+
+
+# 🔑 API keys / secrets (extra safety)
+
+secrets.json
+config.yaml
+
+
