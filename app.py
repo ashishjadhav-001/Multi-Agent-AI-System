@@ -1,5 +1,7 @@
 import streamlit as st
 import streamlit.components.v1 as components
+from dotenv import load_dotenv
+load_dotenv()
 
 st.set_page_config(
     page_title="ResearchMind — AI Research System",

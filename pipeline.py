@@ -1,5 +1,6 @@
 from agent import build_search_agent, build_reader_agent, writer_chain, critic_chain
-
+from dotenv import load_dotenv
+load_dotenv()
 
 def run_research_pipeline(topic : str)-> dict:
     state = {}
